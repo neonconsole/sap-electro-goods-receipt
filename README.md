@@ -4,6 +4,8 @@ A custom **Classic ABAP application** for managing goods receipts against existi
 
 The application supports partial and complete goods receipts, validates received quantities against ordered quantities, maintains order fulfillment statuses, and prevents concurrent processing of the same order using SAP enqueue/dequeue locking.
 
+The same application was later refactored into object-oriented ABAP. That version is available in the repository [sap-electro-goods-receipt-oop](https://github.com/neonconsole/sap-electro-goods-receipt-oop).
+
 ## Features
 
 - **Order-based goods receipt processing** — receive products against existing orders.
