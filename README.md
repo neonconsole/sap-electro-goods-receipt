@@ -8,16 +8,16 @@ The same application was later refactored into object-oriented ABAP. That versio
 
 ## Features
 
-- **Order-based goods receipt processing** — receive products against existing orders.
-- **Product validation** — ensure that a product belongs to the selected order before adding it to a receipt.
-- **Flexible product selection** — search by product ID, enter a product name, or use SAP Search Help to browse products belonging to the selected order.
-- **Quantity validation** — prevent zero or negative quantities and receipts exceeding the remaining ordered quantity.
-- **Partial deliveries** — process a single order across multiple receipts.
-- **Automatic order status management** — update order status based on the quantities received.
-- **Concurrency control** — lock the selected order during receipt posting.
-- **Order status reporting** — filter orders and display results in a SAP SALV table.
-- **Master data maintenance** — maintain products, manufacturers, order headers, and order items.
-- **Multilingual product descriptions** — support English (EN) and German (DE), based on the SAP logon language.
+- **Order-based goods receipt processing** - receive products against existing orders.
+- **Product validation** - ensure that a product belongs to the selected order before adding it to a receipt.
+- **Flexible product selection** - search by product ID, enter a product name, or use SAP Search Help to browse products belonging to the selected order.
+- **Quantity validation** - prevent zero or negative quantities and receipts exceeding the remaining ordered quantity.
+- **Partial deliveries** - process a single order across multiple receipts.
+- **Automatic order status management** - update order status based on the quantities received.
+- **Concurrency control** - lock the selected order during receipt posting.
+- **Order status reporting** - filter orders and display results in a SAP SALV table.
+- **Master data maintenance** - maintain products, manufacturers, order headers, and order items.
+- **Multilingual product descriptions** - support English (EN) and German (DE), based on the SAP logon language.
 
 ## Business Workflow
 
